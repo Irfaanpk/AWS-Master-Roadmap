@@ -1,25 +1,24 @@
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="100" alt="Microsoft Azure"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="130" alt="Amazon Web Services"/>
 
-# Microsoft Azure Learning Hub
+# AWS Learning Hub
 
 ### A Complete Zero-to-Hero Learning Platform
 
-Microsoft Azure | Cloud Engineering | DevOps | Security | Data | AI
+Amazon Web Services | Cloud Engineering | DevOps | Security | Data | AI
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Level](https://img.shields.io/badge/Level-Beginner_to_Advanced-0078D4?style=flat-square)
-![Learning](https://img.shields.io/badge/Learning-Hands_on-0078D4?style=flat-square)
+![AWS](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Level](https://img.shields.io/badge/Level-Beginner_to_Advanced-FF9900?style=flat-square)
+![Learning](https://img.shields.io/badge/Learning-Hands_on-FF9900?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Actively_Maintained-2EA44F?style=flat-square)
 
 ---
 
-A centralized collection of Microsoft Azure learning resources, certification guides, hands-on labs, technical specializations, and enterprise-level cloud projects.
+A centralized collection of AWS learning resources, certification guides, hands-on labs, and enterprise-level cloud projects.
 
 [Learning Paths](#learning-paths) ·
-[Technical Specializations](#technical-specializations) ·
 [Hands-on Projects](#hands-on-projects) ·
 [Technologies](#technologies) ·
 [Resources](#official-resources)
@@ -30,335 +29,91 @@ A centralized collection of Microsoft Azure learning resources, certification gu
 
 ## Learning Paths
 
-### 01 — Cloud Fundamentals
+### 01 — Foundational Certifications
 
 | Exam | Certification | Repository |
 | :--- | :--- | :--- |
-| AZ-900 | Microsoft Azure Fundamentals | [View Course](https://github.com/Irfaanpk/Azure-Zero-to-Hero) |
-| AI-901 | Azure AI Fundamentals | Coming Soon |
-| DP-900 | Azure Data Fundamentals | Coming Soon |
-| SC-900 | Security, Compliance and Identity Fundamentals | Coming Soon |
+| CLF-C02 | AWS Certified Cloud Practitioner | [View Course](REPO_URL) |
+| AIF-C01 | AWS Certified AI Practitioner | [View Course](REPO_URL) |
 
-### 02 — Cloud Administration & Architecture
+### 02 — Associate Certifications
 
 | Exam | Certification | Repository |
 | :--- | :--- | :--- |
-| AZ-104 | Azure Administrator Associate | [View Course](https://github.com/Irfaanpk/Azure-Zero-to-Hero) |
-| AZ-305 | Azure Solutions Architect Expert | [View Course](https://github.com/Irfaanpk/Azure-Solution-Architect-Zero-to-Hero) |
-| AZ-700 | Azure Network Engineer Associate | [View Course](https://github.com/Irfaanpk/Azure-Networking-Zero-to-Hero) |
+| SAA-C03 | AWS Certified Solutions Architect – Associate | [View Course](REPO_URL) |
+| SOA-C03 | AWS Certified CloudOps Engineer – Associate | [View Course](REPO_URL) |
+| DVA-C02 | AWS Certified Developer – Associate | [View Course](REPO_URL) |
+| DEA-C01 | AWS Certified Data Engineer – Associate | [View Course](REPO_URL) |
+| MLA-C01 | AWS Certified Machine Learning Engineer – Associate | [View Course](REPO_URL) |
 
-### 03 — Cloud Development & DevOps
-
-| Exam | Certification | Repository |
-| :--- | :--- | :--- |
-| AI-200 | Azure AI Cloud Developer Associate | Coming Soon |
-| AZ-400 | DevOps Engineer Expert | [View Course](https://github.com/Irfaanpk/Azure-DevOps-Zero-to-Hero) |
-
-### 04 — Cybersecurity, Identity & Compliance
+### 03 — Professional Certifications
 
 | Exam | Certification | Repository |
 | :--- | :--- | :--- |
-| SC-200 | Security Operations Analyst Associate | Coming Soon |
-| SC-300 | Identity and Access Administrator Associate | Coming Soon |
-| SC-401 | Information Security Administrator Associate | Coming Soon |
-| SC-500 | Cloud and AI Security Engineer Associate | [View Course](https://github.com/Irfaanpk/Azure-Cloud-and-AI-Security-Zero-to-Hero) |
-| SC-100 | Cybersecurity Architect Expert | Coming Soon |
+| SAP-C03 | AWS Certified Solutions Architect – Professional | [View Course](REPO_URL) |
+| DOP-C02 | AWS Certified DevOps Engineer – Professional | [View Course](REPO_URL) |
+| AIP-C01 | AWS Certified Generative AI Developer – Professional | [View Course](REPO_URL) |
 
-### 05 — Data Engineering & Analytics
+### 04 — Specialty Certifications
 
 | Exam | Certification | Repository |
 | :--- | :--- | :--- |
-| DP-700 | Fabric Data Engineer Associate | Coming Soon |
-| DP-600 | Fabric Analytics Engineer Associate | Coming Soon |
-| DP-750 | Azure Databricks Data Engineering | Coming Soon |
-| PL-300 | Power BI Data Analyst Associate | Coming Soon |
+| SCS-C03 | AWS Certified Security – Specialty | [View Course](REPO_URL) |
+| ANS-C01 | AWS Certified Advanced Networking – Specialty | [View Course](REPO_URL) |
 
-### 06 — Database Engineering
+> Advanced Networking – Specialty is scheduled to retire on December 31, 2026.
 
-| Exam | Certification | Repository |
-| :--- | :--- | :--- |
-| DP-300 | Azure Database Administrator Associate | Coming Soon |
-| DP-420 | Azure Cosmos DB Developer Specialty | Coming Soon |
-| DP-800 | SQL AI Developer Associate | Coming Soon |
-
-### 07 — Artificial Intelligence & Machine Learning
+### 05 — Business Certifications
 
 | Exam | Certification | Repository |
 | :--- | :--- | :--- |
-| AI-103 | Azure AI Apps and Agents Developer Associate | Coming Soon |
-| AI-300 | Machine Learning Operations Engineer Associate | Coming Soon |
-| AI-500 | Multi-Agent AI Solutions Expert | Coming Soon |
-
-### 08 — Hybrid Cloud & Modern Workplace
-
-| Exam | Certification | Repository |
-| :--- | :--- | :--- |
-| AZ-802 | Windows Server Administrator Associate | Coming Soon |
-| MD-102 | Endpoint Administrator Associate | Coming Soon |
-| AB-900 | Copilot and Agent Administration Fundamentals | Coming Soon |
-
-### 09 — Azure Specialty Certifications
-
-| Exam | Certification | Repository |
-| :--- | :--- | :--- |
-| AZ-120 | Azure for SAP Workloads Specialty | Coming Soon |
-| AZ-140 | Azure Virtual Desktop Specialty | Coming Soon |
-
-### 10 — Business Applications & Agentic AI
-
-| Exam | Certification | Repository |
-| :--- | :--- | :--- |
-| PL-900 | Power Platform Fundamentals | Coming Soon |
-| AB-100 | Agentic AI Business Solutions Architect | Coming Soon |
-
----
-
-## Technical Specializations
-
-Technology-focused learning paths beyond certification requirements.
-
-### 01 — Cloud Infrastructure & Architecture
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure Enterprise Architecture | Coming Soon |
-| Azure Landing Zones | Coming Soon |
-| Azure Cloud Adoption Framework | Coming Soon |
-| Azure Well-Architected Framework | Coming Soon |
-| Azure Cloud Migration | Coming Soon |
-| Azure Backup & Disaster Recovery | Coming Soon |
-| Azure High Availability & Scalability | Coming Soon |
-
-### 02 — Cloud Networking
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure Advanced Networking | [View Course](https://github.com/Irfaanpk/Azure-Networking-Zero-to-Hero) |
-| Azure Hybrid Networking | Coming Soon |
-| Azure Network Security | Coming Soon |
-| Azure Private Connectivity | Coming Soon |
-| Azure DNS & Traffic Management | Coming Soon |
-| Azure Load Balancing | Coming Soon |
-
-### 03 — DevOps & Platform Engineering
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure DevOps | [View Course](https://github.com/Irfaanpk/Azure-DevOps-Zero-to-Hero) |
-| Azure CI/CD | Coming Soon |
-| GitHub Actions | Coming Soon |
-| Azure GitOps | Coming Soon |
-| Azure DevSecOps | Coming Soon |
-| Azure Platform Engineering | Coming Soon |
-| Azure Site Reliability Engineering | Coming Soon |
-| Azure Agentic DevOps | Coming Soon |
-
-### 04 — Infrastructure as Code & Automation
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Terraform on Azure | Coming Soon |
-| OpenTofu on Azure | Coming Soon |
-| Azure Bicep | Coming Soon |
-| Azure ARM Templates | Coming Soon |
-| Ansible on Azure | Coming Soon |
-| Azure CLI | Coming Soon |
-| Azure PowerShell | Coming Soon |
-| Azure Automation | Coming Soon |
-
-### 05 — Containers & Kubernetes
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Docker on Azure | Coming Soon |
-| Azure Kubernetes Service (AKS) | Coming Soon |
-| Azure Container Registry (ACR) | Coming Soon |
-| Azure Container Apps (ACA) | Coming Soon |
-| Azure Container Instances (ACI) | Coming Soon |
-| Kubernetes Security | Coming Soon |
-| Helm & Kustomize | Coming Soon |
-| Argo CD on Azure | Coming Soon |
-| Azure Service Mesh | Coming Soon |
-
-### 06 — Cloud Security & Governance
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure Cloud and AI Security | [View Course](https://github.com/Irfaanpk/Azure-Cloud-and-AI-Security-Zero-to-Hero) |
-| Microsoft Entra ID | Coming Soon |
-| Microsoft Sentinel | Coming Soon |
-| Microsoft Defender for Cloud | Coming Soon |
-| Microsoft Defender XDR | Coming Soon |
-| Microsoft Purview | Coming Soon |
-| Azure Key Vault | Coming Soon |
-| Azure Policy & Governance | Coming Soon |
-| Azure Zero Trust Architecture | Coming Soon |
-| Azure Security Operations | Coming Soon |
-| Azure Cloud Compliance | Coming Soon |
-
-### 07 — Data Engineering & Big Data
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure Data Engineering | Coming Soon |
-| Azure Data Factory | Coming Soon |
-| Azure Databricks | Coming Soon |
-| Azure Synapse Analytics | Coming Soon |
-| Azure Data Lake Storage | Coming Soon |
-| Microsoft Fabric | Coming Soon |
-| Azure Stream Analytics | Coming Soon |
-| Azure Event Hubs | Coming Soon |
-| Apache Spark on Azure | Coming Soon |
-| Azure Data Warehousing | Coming Soon |
-| Azure Big Data Analytics | Coming Soon |
-| Azure DataOps | Coming Soon |
-
-### 08 — Databases & Data Analytics
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure SQL Database | Coming Soon |
-| Azure SQL Managed Instance | Coming Soon |
-| Azure Cosmos DB | Coming Soon |
-| Azure Database for PostgreSQL | Coming Soon |
-| Azure Database for MySQL | Coming Soon |
-| Azure Managed Redis | Coming Soon |
-| Microsoft Power BI | Coming Soon |
-
-### 09 — Artificial Intelligence & Machine Learning
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure Artificial Intelligence | Coming Soon |
-| Azure Machine Learning | Coming Soon |
-| Azure Data Science | Coming Soon |
-| Azure Deep Learning | Coming Soon |
-| Azure Computer Vision | Coming Soon |
-| Azure Natural Language Processing | Coming Soon |
-| Azure AI Search | Coming Soon |
-| Microsoft Foundry | Coming Soon |
-| Responsible AI | Coming Soon |
-
-### 10 — Generative AI & Agentic AI
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure Generative AI | Coming Soon |
-| Azure OpenAI | Coming Soon |
-| Azure Agentic AI | Coming Soon |
-| Azure Multi-Agent Systems | Coming Soon |
-| Retrieval-Augmented Generation (RAG) | Coming Soon |
-| Model Context Protocol (MCP) | Coming Soon |
-| Microsoft Agent Framework | Coming Soon |
-| Semantic Kernel | Coming Soon |
-| Microsoft Copilot Studio | Coming Soon |
-| AI Model Fine-Tuning | Coming Soon |
-| AI Prompt Engineering | Coming Soon |
-
-### 11 — MLOps, LLMOps & AIOps
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure MLOps | Coming Soon |
-| Azure LLMOps | Coming Soon |
-| Azure AIOps | Coming Soon |
-| Azure AgentOps | Coming Soon |
-| MLflow on Azure | Coming Soon |
-| Machine Learning Pipelines | Coming Soon |
-| AI Model Deployment & Serving | Coming Soon |
-| AI Model Monitoring & Evaluation | Coming Soon |
-| Azure AI Infrastructure & GPU Computing | Coming Soon |
-
-### 12 — Hybrid Cloud & Endpoint Management
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Microsoft Hybrid Cloud | Coming Soon |
-| Windows Server Administration | Coming Soon |
-| Active Directory | Coming Soon |
-| Active Directory Group Policy | Coming Soon |
-| Microsoft Entra Connect | Coming Soon |
-| Azure Arc | Coming Soon |
-| Azure Local | Coming Soon |
-| Microsoft Intune | Coming Soon |
-| Microsoft 365 Administration | Coming Soon |
-| Azure Virtual Desktop | Coming Soon |
-
-### 13 — Serverless & Application Integration
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure Functions | Coming Soon |
-| Azure Logic Apps | Coming Soon |
-| Azure App Service | Coming Soon |
-| Azure API Management | Coming Soon |
-| Azure Service Bus | Coming Soon |
-| Azure Event Grid | Coming Soon |
-| Azure Microservices | Coming Soon |
-| Azure Event-Driven Architecture | Coming Soon |
-| Azure Durable Functions | Coming Soon |
-
-### 14 — Monitoring, Observability & FinOps
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure Monitor | Coming Soon |
-| Azure Log Analytics & KQL | Coming Soon |
-| Azure Application Insights | Coming Soon |
-| Prometheus & Grafana on Azure | Coming Soon |
-| OpenTelemetry on Azure | Coming Soon |
-| Azure FinOps | Coming Soon |
-| Azure Cost Management | Coming Soon |
-| Azure Cost Optimization | Coming Soon |
-| Azure Performance Engineering | Coming Soon |
-
-### 15 — IoT, Edge & Specialized Computing
-
-| Learning Path | Repository |
-| :--- | :--- |
-| Azure Internet of Things (IoT) | Coming Soon |
-| Azure IoT Operations | Coming Soon |
-| Azure Edge Computing | Coming Soon |
-| Azure Digital Twins | Coming Soon |
-| Azure High Performance Computing (HPC) | Coming Soon |
-| Azure Quantum Computing | Coming Soon |
-| SAP on Azure | Coming Soon |
+| AIB-C01 | AWS Certified AI Business Strategist (Beta) | [View Course](REPO_URL) |
 
 ---
 
 ## Hands-on Projects
 
-Practical implementations focused on real-world cloud environments and enterprise architecture.
+Practical implementations focused on real-world AWS environments, enterprise architecture, automation, security, and artificial intelligence.
 
 | Project Repository | Focus Area | Access |
 | :--- | :--- | :--- |
-| Azure Beginner Projects | Cloud Fundamentals | Coming Soon |
-| Azure Advanced Projects | Enterprise Cloud Infrastructure | Coming Soon |
-| Azure Architecture Projects | Cloud Solution Design | Coming Soon |
-| Azure Networking Projects | Networking & Connectivity | Coming Soon |
-| Azure DevOps Projects | CI/CD & Automation | Coming Soon |
-| Azure DevSecOps Projects | Secure Software Delivery | Coming Soon |
-| Azure Terraform Projects | Infrastructure as Code | Coming Soon |
-| Azure Kubernetes Projects | Container Orchestration | Coming Soon |
-| Azure Platform Engineering Projects | Internal Developer Platforms | Coming Soon |
-| Azure Security Projects | Security & Governance | Coming Soon |
-| Azure Data Engineering Projects | Data Pipelines & Big Data | Coming Soon |
-| Azure Data Analytics Projects | Business Intelligence | Coming Soon |
-| Azure Machine Learning Projects | ML Engineering | Coming Soon |
-| Azure MLOps Projects | ML Lifecycle Automation | Coming Soon |
-| Azure LLMOps Projects | LLM Lifecycle Management | Coming Soon |
-| Azure Generative AI Projects | LLM & RAG Applications | Coming Soon |
-| Azure Agentic AI Projects | AI Agents & Automation | Coming Soon |
-| Azure Hybrid Cloud Projects | Hybrid Infrastructure | Coming Soon |
-| Azure Serverless Projects | Event-Driven Applications | Coming Soon |
-| Azure FinOps Projects | Cloud Cost Optimization | Coming Soon |
-| Azure SRE Projects | Reliability & Observability | Coming Soon |
+| AWS Beginner Projects | Cloud Fundamentals | [Explore](REPO_URL) |
+| AWS Advanced Projects | Enterprise Cloud Infrastructure | [Explore](REPO_URL) |
+| AWS Architecture Projects | Cloud Solution Design | [Explore](REPO_URL) |
+| AWS Networking Projects | VPC, Transit Gateway & Hybrid Connectivity | [Explore](REPO_URL) |
+| AWS DevOps Projects | CI/CD & Automation | [Explore](REPO_URL) |
+| AWS DevSecOps Projects | Secure Software Delivery | [Explore](REPO_URL) |
+| AWS Terraform Projects | Infrastructure as Code | [Explore](REPO_URL) |
+| AWS CloudFormation Projects | Infrastructure Automation | [Explore](REPO_URL) |
+| AWS CDK Projects | Cloud Development Kit | [Explore](REPO_URL) |
+| AWS Kubernetes Projects | Amazon EKS & Container Orchestration | [Explore](REPO_URL) |
+| AWS ECS Projects | Containerized Applications | [Explore](REPO_URL) |
+| AWS Platform Engineering Projects | Internal Developer Platforms | [Explore](REPO_URL) |
+| AWS Security Projects | Cloud Security & Governance | [Explore](REPO_URL) |
+| AWS Data Engineering Projects | Data Pipelines & Big Data | [Explore](REPO_URL) |
+| AWS Data Analytics Projects | Data Analytics & Business Intelligence | [Explore](REPO_URL) |
+| AWS Database Projects | Database Architecture & Management | [Explore](REPO_URL) |
+| AWS Machine Learning Projects | Amazon SageMaker AI | [Explore](REPO_URL) |
+| AWS MLOps Projects | ML Lifecycle Automation | [Explore](REPO_URL) |
+| AWS LLMOps Projects | LLM Lifecycle Management | [Explore](REPO_URL) |
+| AWS AIOps Projects | AI-Powered Cloud Operations | [Explore](REPO_URL) |
+| AWS Generative AI Projects | Amazon Bedrock, LLM & RAG | [Explore](REPO_URL) |
+| AWS Agentic AI Projects | AI Agents & Multi-Agent Systems | [Explore](REPO_URL) |
+| AWS AgentOps Projects | AI Agent Deployment & Monitoring | [Explore](REPO_URL) |
+| AWS Hybrid Cloud Projects | Hybrid Cloud Infrastructure | [Explore](REPO_URL) |
+| AWS Serverless Projects | Lambda & Event-Driven Applications | [Explore](REPO_URL) |
+| AWS Microservices Projects | Distributed Application Architecture | [Explore](REPO_URL) |
+| AWS Disaster Recovery Projects | Backup & Business Continuity | [Explore](REPO_URL) |
+| AWS Cloud Migration Projects | Application & Infrastructure Migration | [Explore](REPO_URL) |
+| AWS FinOps Projects | Cloud Cost Optimization | [Explore](REPO_URL) |
+| AWS SRE Projects | Reliability & Observability | [Explore](REPO_URL) |
+| AWS IoT Projects | Internet of Things & Edge Computing | [Explore](REPO_URL) |
 
 ---
 
 ## Archived Certifications
 
-Retired Microsoft certifications retained for technical learning and reference.
+Previous-generation AWS certification learning paths retained for technical reference.
 
 <details>
 <summary>View Archived Certification Learning Paths</summary>
@@ -367,19 +122,15 @@ Retired Microsoft certifications retained for technical learning and reference.
 
 | Exam | Certification | Repository |
 | :--- | :--- | :--- |
-| AZ-204 | Azure Developer Associate | Coming Soon |
-| AZ-500 | Azure Security Engineer Associate | Coming Soon |
-| AZ-800 / AZ-801 | Windows Server Hybrid Administrator Associate | Coming Soon |
-| AI-900 | Azure AI Fundamentals | Coming Soon |
-| AI-102 | Azure AI Engineer Associate | Coming Soon |
-| DP-100 | Azure Data Scientist Associate | Coming Soon |
-| DP-203 | Azure Data Engineer Associate | Coming Soon |
-| DP-500 | Azure Enterprise Data Analyst Associate | Coming Soon |
-| SC-400 | Information Protection and Compliance Administrator Associate | Coming Soon |
-| AZ-220 | Azure IoT Developer Specialty | Coming Soon |
-| AZ-600 | Azure Stack Hub Operator Associate | Coming Soon |
-| MS-900 | Microsoft 365 Fundamentals | Coming Soon |
-| MS-102 | Microsoft 365 Administrator Expert | Coming Soon |
+| SOA-C02 | AWS Certified SysOps Administrator – Associate | [View Course](REPO_URL) |
+| SAP-C02 | AWS Certified Solutions Architect – Professional (Previous Version) | [View Course](REPO_URL) |
+| SCS-C02 | AWS Certified Security – Specialty (Previous Version) | [View Course](REPO_URL) |
+| MLS-C01 | AWS Certified Machine Learning – Specialty | [View Course](REPO_URL) |
+| DAS-C01 | AWS Certified Data Analytics – Specialty | [View Course](REPO_URL) |
+| DBS-C01 | AWS Certified Database – Specialty | [View Course](REPO_URL) |
+| PAS-C01 | AWS Certified SAP on AWS – Specialty | [View Course](REPO_URL) |
+| AXS-C01 | AWS Certified Alexa Skill Builder – Specialty | [View Course](REPO_URL) |
+| BDS-C00 | AWS Certified Big Data – Specialty | [View Course](REPO_URL) |
 
 </details>
 
@@ -389,61 +140,127 @@ Retired Microsoft certifications retained for technical learning and reference.
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="45" alt="Azure"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" width="45" alt="Azure DevOps"/>
+### Cloud & Infrastructure
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55" alt="AWS"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" width="45" alt="Terraform"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="45" alt="Kubernetes"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" width="45" alt="Ansible"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="45" alt="Linux"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="45" alt="Bash"/>
+
+<br/><br/>
+
+AWS · Terraform · CloudFormation · AWS CDK · Ansible · Linux · Bash
+
+EC2 · VPC · S3 · Route 53 · IAM · Auto Scaling · Elastic Load Balancing
+
+### DevOps & Containers
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="45" alt="GitHub Actions"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" width="45" alt="Jenkins"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="45" alt="Docker"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" width="45" alt="Ansible"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="45" alt="Kubernetes"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="45" alt="PowerShell"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/helm/helm-original.svg" width="45" alt="Helm"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="45" alt="Linux"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/argocd/argocd-original.svg" width="45" alt="Argo CD"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" alt="Git"/>
 
 <br/><br/>
 
+CodePipeline · CodeBuild · CodeDeploy · GitHub Actions · Jenkins
+
+Amazon EKS · Amazon ECS · Amazon ECR · AWS Fargate
+
+Docker · Kubernetes · Helm · Argo CD · Git
+
+### Data Engineering & Analytics
+
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" alt="Python"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" width="45" alt="Apache Spark"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" width="45" alt="Apache Kafka"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="45" alt="PostgreSQL"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="45" alt="MySQL"/>
+
+<br/><br/>
+
+AWS Glue · Amazon EMR · Amazon Redshift · Amazon Athena
+
+Amazon Kinesis · Amazon MSK · AWS Lake Formation · Amazon Data Firehose
+
+Amazon RDS · Amazon Aurora · DynamoDB · Amazon OpenSearch Service
+
+Python · Apache Spark · Apache Kafka · PostgreSQL · MySQL
+
+### Artificial Intelligence & Machine Learning
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" alt="Python"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="45" alt="TensorFlow"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="45" alt="PyTorch"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="45" alt="PostgreSQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="45" alt="Jupyter"/>
 &nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="45" alt="NumPy"/>
+
+<br/><br/>
+
+Amazon Bedrock · Amazon SageMaker AI · Amazon Q Developer
+
+Amazon Bedrock AgentCore · Knowledge Bases · AI Agents
+
+Generative AI · Agentic AI · RAG · MCP · Multi-Agent Systems
+
+MLOps · LLMOps · AgentOps · MLflow · TensorFlow · PyTorch
+
+### Security & Governance
+
+AWS IAM · IAM Identity Center · AWS Organizations · AWS Control Tower
+
+AWS KMS · AWS Secrets Manager · AWS WAF · AWS Shield
+
+Amazon GuardDuty · Amazon Inspector · AWS Security Hub
+
+Amazon Detective · Amazon Macie · AWS Config · AWS Network Firewall
+
+### Monitoring & Observability
+
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" width="45" alt="Prometheus"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" width="45" alt="Grafana"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/helm/helm-original.svg" width="45" alt="Helm"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg" width="45" alt="Elasticsearch"/>
 &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/argocd/argocd-original.svg" width="45" alt="Argo CD"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kibana/kibana-original.svg" width="45" alt="Kibana"/>
 
 <br/><br/>
 
-**Cloud & Infrastructure**
+Amazon CloudWatch · AWS CloudTrail · AWS X-Ray
 
-Azure · Terraform · Bicep · ARM · Ansible · Linux · PowerShell
+Amazon Managed Service for Prometheus · Amazon Managed Grafana
 
-**DevOps & Containers**
+OpenTelemetry · Prometheus · Grafana · Elasticsearch · Kibana
 
-Azure DevOps · GitHub Actions · Docker · Kubernetes · Helm · Argo CD
+### Serverless & Application Integration
 
-**Data & Artificial Intelligence**
+AWS Lambda · Amazon API Gateway · AWS Step Functions
 
-Microsoft Fabric · Databricks · Apache Spark · Python · MLflow · TensorFlow · PyTorch · Microsoft Foundry
+Amazon EventBridge · Amazon SQS · Amazon SNS
 
-**Security & Observability**
-
-Microsoft Entra · Microsoft Sentinel · Microsoft Defender · Azure Monitor · Prometheus · Grafana
+AWS AppSync · AWS SAM · AWS Amplify
 
 </div>
 
@@ -453,18 +270,22 @@ Microsoft Entra · Microsoft Sentinel · Microsoft Defender · Azure Monitor · 
 
 | Resource | Access |
 | :--- | :--- |
-| Microsoft Learn | [Visit](https://learn.microsoft.com/) |
-| Azure Documentation | [Visit](https://learn.microsoft.com/en-us/azure/) |
-| Microsoft Certifications | [Visit](https://learn.microsoft.com/en-us/credentials/browse/) |
-| Azure Architecture Center | [Visit](https://learn.microsoft.com/en-us/azure/architecture/) |
-| Azure Well-Architected Framework | [Visit](https://learn.microsoft.com/en-us/azure/well-architected/) |
-| Azure Cloud Adoption Framework | [Visit](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/) |
-| Microsoft Fabric Documentation | [Visit](https://learn.microsoft.com/en-us/fabric/) |
-| Microsoft Security Documentation | [Visit](https://learn.microsoft.com/en-us/security/) |
-| Microsoft Foundry Documentation | [Visit](https://learn.microsoft.com/en-us/azure/ai-foundry/) |
-| Azure Pricing Calculator | [Visit](https://azure.microsoft.com/en-us/pricing/calculator/) |
-| Azure Updates | [Visit](https://azure.microsoft.com/en-us/updates/) |
-| Azure Portal | [Visit](https://portal.azure.com/) |
+| AWS Official Website | [Visit](https://aws.amazon.com/) |
+| AWS Documentation | [Visit](https://docs.aws.amazon.com/) |
+| AWS Certifications | [Visit](https://aws.amazon.com/certification/) |
+| AWS Certification Exam Guides | [Visit](https://docs.aws.amazon.com/aws-certification/latest/examguides/) |
+| AWS Skill Builder | [Visit](https://skillbuilder.aws/) |
+| AWS Architecture Center | [Visit](https://aws.amazon.com/architecture/) |
+| AWS Well-Architected Framework | [Visit](https://aws.amazon.com/architecture/well-architected/) |
+| AWS Cloud Adoption Framework | [Visit](https://aws.amazon.com/cloud-adoption-framework/) |
+| AWS Workshops | [Visit](https://workshops.aws/) |
+| AWS Samples | [Visit](https://github.com/aws-samples) |
+| AWS Security Documentation | [Visit](https://docs.aws.amazon.com/security/) |
+| AWS Machine Learning | [Visit](https://aws.amazon.com/machine-learning/) |
+| AWS Generative AI | [Visit](https://aws.amazon.com/generative-ai/) |
+| AWS Pricing Calculator | [Visit](https://calculator.aws/) |
+| AWS What's New | [Visit](https://aws.amazon.com/new/) |
+| AWS Management Console | [Visit](https://console.aws.amazon.com/) |
 
 ---
 
@@ -478,17 +299,17 @@ Cloud & DevOps Engineer
 
 Cloud Engineering | Infrastructure Automation | Security | AI
 
-[GitHub](https://github.com/Irfaanpk)
+[![GitHub](https://img.shields.io/badge/GitHub-Irfaanpk-181717?style=flat-square&logo=github)](https://github.com/Irfaanpk)
 
 ---
 
 If you find this repository useful, consider giving it a star.
 
-![Stars](https://img.shields.io/github/stars/Irfaanpk/Azure-Learning-Hub?style=flat-square&color=0078D4)
-![Forks](https://img.shields.io/github/forks/Irfaanpk/Azure-Learning-Hub?style=flat-square&color=0078D4)
+![Stars](https://img.shields.io/github/stars/Irfaanpk/AWS-Learning-Hub?style=flat-square&color=FF9900)
+![Forks](https://img.shields.io/github/forks/Irfaanpk/AWS-Learning-Hub?style=flat-square&color=FF9900)
 
 **Learn. Build. Deploy. Innovate.**
 
-Copyright © Azure Learning Hub
+Copyright © AWS Learning Hub
 
 </div>

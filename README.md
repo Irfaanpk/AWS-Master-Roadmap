@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="130" alt="Amazon Web Services"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="120" alt="Amazon Web Services"/>
 
 # AWS Learning Hub
 
@@ -42,9 +42,9 @@ A centralized collection of AWS learning resources, certification guides, hands-
 | :--- | :--- | :--- |
 | SAA-C03 | AWS Certified Solutions Architect – Associate | [View Course](REPO_URL) |
 | SOA-C03 | AWS Certified CloudOps Engineer – Associate | [View Course](REPO_URL) |
-| DVA-C02 | AWS Certified Developer – Associate | [View Course](REPO_URL) |
+| DVA-C03 | AWS Certified Developer – Associate | [View Course](REPO_URL) |
 | DEA-C01 | AWS Certified Data Engineer – Associate | [View Course](REPO_URL) |
-| MLA-C01 | AWS Certified Machine Learning Engineer – Associate | [View Course](REPO_URL) |
+| MLA-C01 / MLA-C02 | AWS Certified Machine Learning Engineer – Associate | [View Course](REPO_URL) |
 
 ### 03 — Professional Certifications
 
@@ -61,8 +61,6 @@ A centralized collection of AWS learning resources, certification guides, hands-
 | SCS-C03 | AWS Certified Security – Specialty | [View Course](REPO_URL) |
 | ANS-C01 | AWS Certified Advanced Networking – Specialty | [View Course](REPO_URL) |
 
-> Advanced Networking – Specialty is scheduled to retire on December 31, 2026.
-
 ### 05 — Business Certifications
 
 | Exam | Certification | Repository |
@@ -73,39 +71,39 @@ A centralized collection of AWS learning resources, certification guides, hands-
 
 ## Hands-on Projects
 
-Practical implementations focused on real-world AWS environments, enterprise architecture, automation, security, and artificial intelligence.
+Practical implementations focused on real-world AWS environments and enterprise architecture.
 
 | Project Repository | Focus Area | Access |
 | :--- | :--- | :--- |
 | AWS Beginner Projects | Cloud Fundamentals | [Explore](REPO_URL) |
 | AWS Advanced Projects | Enterprise Cloud Infrastructure | [Explore](REPO_URL) |
 | AWS Architecture Projects | Cloud Solution Design | [Explore](REPO_URL) |
-| AWS Networking Projects | VPC, Transit Gateway & Hybrid Connectivity | [Explore](REPO_URL) |
+| AWS Networking Projects | VPC & Hybrid Connectivity | [Explore](REPO_URL) |
 | AWS DevOps Projects | CI/CD & Automation | [Explore](REPO_URL) |
 | AWS DevSecOps Projects | Secure Software Delivery | [Explore](REPO_URL) |
 | AWS Terraform Projects | Infrastructure as Code | [Explore](REPO_URL) |
 | AWS CloudFormation Projects | Infrastructure Automation | [Explore](REPO_URL) |
 | AWS CDK Projects | Cloud Development Kit | [Explore](REPO_URL) |
-| AWS Kubernetes Projects | Amazon EKS & Container Orchestration | [Explore](REPO_URL) |
+| AWS Kubernetes Projects | Amazon EKS | [Explore](REPO_URL) |
 | AWS ECS Projects | Containerized Applications | [Explore](REPO_URL) |
 | AWS Platform Engineering Projects | Internal Developer Platforms | [Explore](REPO_URL) |
 | AWS Security Projects | Cloud Security & Governance | [Explore](REPO_URL) |
 | AWS Data Engineering Projects | Data Pipelines & Big Data | [Explore](REPO_URL) |
-| AWS Data Analytics Projects | Data Analytics & Business Intelligence | [Explore](REPO_URL) |
-| AWS Database Projects | Database Architecture & Management | [Explore](REPO_URL) |
+| AWS Data Analytics Projects | Business Intelligence | [Explore](REPO_URL) |
+| AWS Database Projects | Database Architecture | [Explore](REPO_URL) |
 | AWS Machine Learning Projects | Amazon SageMaker AI | [Explore](REPO_URL) |
 | AWS MLOps Projects | ML Lifecycle Automation | [Explore](REPO_URL) |
 | AWS LLMOps Projects | LLM Lifecycle Management | [Explore](REPO_URL) |
-| AWS AIOps Projects | AI-Powered Cloud Operations | [Explore](REPO_URL) |
-| AWS Generative AI Projects | Amazon Bedrock, LLM & RAG | [Explore](REPO_URL) |
+| AWS AIOps Projects | AI-Powered Operations | [Explore](REPO_URL) |
+| AWS Generative AI Projects | Amazon Bedrock & RAG | [Explore](REPO_URL) |
 | AWS Agentic AI Projects | AI Agents & Multi-Agent Systems | [Explore](REPO_URL) |
-| AWS AgentOps Projects | AI Agent Deployment & Monitoring | [Explore](REPO_URL) |
-| AWS Hybrid Cloud Projects | Hybrid Cloud Infrastructure | [Explore](REPO_URL) |
-| AWS Serverless Projects | Lambda & Event-Driven Applications | [Explore](REPO_URL) |
-| AWS Microservices Projects | Distributed Application Architecture | [Explore](REPO_URL) |
-| AWS Disaster Recovery Projects | Backup & Business Continuity | [Explore](REPO_URL) |
-| AWS Cloud Migration Projects | Application & Infrastructure Migration | [Explore](REPO_URL) |
-| AWS FinOps Projects | Cloud Cost Optimization | [Explore](REPO_URL) |
+| AWS AgentOps Projects | Agent Deployment & Monitoring | [Explore](REPO_URL) |
+| AWS Hybrid Cloud Projects | Hybrid Infrastructure | [Explore](REPO_URL) |
+| AWS Serverless Projects | Event-Driven Applications | [Explore](REPO_URL) |
+| AWS Microservices Projects | Distributed Applications | [Explore](REPO_URL) |
+| AWS Disaster Recovery Projects | Business Continuity | [Explore](REPO_URL) |
+| AWS Cloud Migration Projects | Application Migration | [Explore](REPO_URL) |
+| AWS FinOps Projects | Cost Optimization | [Explore](REPO_URL) |
 | AWS SRE Projects | Reliability & Observability | [Explore](REPO_URL) |
 | AWS IoT Projects | Internet of Things & Edge Computing | [Explore](REPO_URL) |
 
@@ -113,7 +111,7 @@ Practical implementations focused on real-world AWS environments, enterprise arc
 
 ## Archived Certifications
 
-Previous-generation AWS certification learning paths retained for technical reference.
+Previous-generation certification learning paths retained for technical reference.
 
 <details>
 <summary>View Archived Certification Learning Paths</summary>
@@ -123,6 +121,7 @@ Previous-generation AWS certification learning paths retained for technical refe
 | Exam | Certification | Repository |
 | :--- | :--- | :--- |
 | SOA-C02 | AWS Certified SysOps Administrator – Associate | [View Course](REPO_URL) |
+| DVA-C02 | AWS Certified Developer – Associate (Previous Version) | [View Course](REPO_URL) |
 | SAP-C02 | AWS Certified Solutions Architect – Professional (Previous Version) | [View Course](REPO_URL) |
 | SCS-C02 | AWS Certified Security – Specialty (Previous Version) | [View Course](REPO_URL) |
 | MLS-C01 | AWS Certified Machine Learning – Specialty | [View Course](REPO_URL) |
@@ -142,7 +141,7 @@ Previous-generation AWS certification learning paths retained for technical refe
 
 ### Cloud & Infrastructure
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55" alt="AWS"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45" alt="AWS"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" width="45" alt="Terraform"/>
 &nbsp;&nbsp;
@@ -201,8 +200,6 @@ AWS Glue · Amazon EMR · Amazon Redshift · Amazon Athena
 Amazon Kinesis · Amazon MSK · AWS Lake Formation · Amazon Data Firehose
 
 Amazon RDS · Amazon Aurora · DynamoDB · Amazon OpenSearch Service
-
-Python · Apache Spark · Apache Kafka · PostgreSQL · MySQL
 
 ### Artificial Intelligence & Machine Learning
 
